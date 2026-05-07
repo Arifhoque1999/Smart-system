@@ -1,0 +1,16 @@
+node_modules
+.env
+echo "# Environment files" > .gitignore
+echo ".env" >> .gitignore
+echo ".env.local" >> .gitignore
+echo "" >> .gitignore
+echo "# Firebase service accounts" >> .gitignore
+echo "firebase/" >> .gitignore
+echo "*.json" >> .gitignore
+echo "" >> .gitignore
+echo "# Uploads and large files" >> .gitignore
+echo "uploads/" >> .gitignore
+echo "videos/" >> .gitignore
+echo "" >> .gitignore
+echo "# Dependencies" >> .gitignore
+echo "node_modules/" >> .gitignore
